@@ -1,5 +1,7 @@
 # live-tts
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 [English](#english) | [中文](#chinese)
 
 <a id="english"></a>
