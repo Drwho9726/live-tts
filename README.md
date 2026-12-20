@@ -109,7 +109,7 @@ included.
 
 ### License
 
-[MIT](LICENSE). Engine binaries and model weights keep their upstream licenses;
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) (`LicenseRef-MITNC-1.0`). Engine binaries and model weights keep their upstream licenses;
 see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ---
@@ -216,5 +216,5 @@ Python 3.8+；可选 `numpy` 用于变速不变调。qwentts.cpp 目前运行在
 
 ### 许可证
 
-[MIT](LICENSE)。引擎二进制和模型权重遵循各自的上游许可证，详见
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)（`LicenseRef-MITNC-1.0`）。引擎二进制和模型权重遵循各自的上游许可证，详见
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
